@@ -1,0 +1,441 @@
+{
+  "pinHash": "623ccc8b0ff13c4802bb4e6852be61c0ac7a8eef29595eb6e27b6d12c6d8da5c",
+  "pinSalt": "a1057bad834a1f63a9887827d61d45d1",
+  "categories": [
+    {
+      "id": "cat_deep_work",
+      "name": "Deep Work",
+      "color": "#3B82F6",
+      "icon": "Code2",
+      "isDefault": true
+    },
+    {
+      "id": "cat_meetings",
+      "name": "Meetings & Calls",
+      "color": "#8B5CF6",
+      "icon": "Users",
+      "isDefault": true
+    },
+    {
+      "id": "cat_design",
+      "name": "UI & Product Design",
+      "color": "#EC4899",
+      "icon": "Palette",
+      "isDefault": true
+    },
+    {
+      "id": "cat_research",
+      "name": "Research & Learning",
+      "color": "#10B981",
+      "icon": "BookOpen",
+      "isDefault": true
+    },
+    {
+      "id": "cat_admin",
+      "name": "Admin & Operations",
+      "color": "#F59E0B",
+      "icon": "Mail",
+      "isDefault": true
+    },
+    {
+      "id": "cat_health",
+      "name": "Health & Break",
+      "color": "#06B6D4",
+      "icon": "Coffee",
+      "isDefault": true
+    }
+  ],
+  "presets": [
+    {
+      "id": "pre_1",
+      "title": "Core Feature Coding",
+      "categoryId": "cat_deep_work",
+      "tags": [
+        "Frontend",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "pre_2",
+      "title": "API & DB Optimization",
+      "categoryId": "cat_deep_work",
+      "tags": [
+        "Backend",
+        "Performance"
+      ]
+    },
+    {
+      "id": "pre_3",
+      "title": "Daily Sync & Standup",
+      "categoryId": "cat_meetings",
+      "tags": [
+        "Sync",
+        "Team"
+      ]
+    },
+    {
+      "id": "pre_4",
+      "title": "Wireframing & UI Polish",
+      "categoryId": "cat_design",
+      "tags": [
+        "Figma",
+        "Design"
+      ]
+    },
+    {
+      "id": "pre_5",
+      "title": "System Architecture Docs",
+      "categoryId": "cat_research",
+      "tags": [
+        "Docs",
+        "Specs"
+      ]
+    },
+    {
+      "id": "pre_6",
+      "title": "Inbox Zero & Scheduling",
+      "categoryId": "cat_admin",
+      "tags": [
+        "Admin",
+        "Email"
+      ]
+    },
+    {
+      "id": "pre_7",
+      "title": "Reading & Upskilling",
+      "categoryId": "cat_research",
+      "tags": [
+        "Study"
+      ]
+    },
+    {
+      "id": "pre_8",
+      "title": "Pomodoro Coffee Walk",
+      "categoryId": "cat_health",
+      "tags": [
+        "Recharge"
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_5_0_3rxq6",
+      "title": "Design System Tokens",
+      "categoryId": "cat_design",
+      "startTime": 1787365110247,
+      "endTime": 1787369310247,
+      "durationSeconds": 4200,
+      "notes": "Standardized spacing and semantic colors",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_5_1_sn5n1",
+      "title": "Performance Profiling",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787370510247,
+      "endTime": 1787373810247,
+      "durationSeconds": 3300,
+      "notes": "Identified rendering bottlenecks",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_5_2_i6sdd",
+      "title": "Customer Demo Call",
+      "categoryId": "cat_meetings",
+      "startTime": 1787375010247,
+      "endTime": 1787376810247,
+      "durationSeconds": 1800,
+      "notes": "Walked through prototype v2",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_5_3_7q6u4",
+      "title": "Technical Whitepaper",
+      "categoryId": "cat_research",
+      "startTime": 1787378010247,
+      "endTime": 1787381610247,
+      "durationSeconds": 3600,
+      "notes": "Analyzed distributed caching strategies",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_5_4_vrs9k",
+      "title": "Email & Task Sorting",
+      "categoryId": "cat_admin",
+      "startTime": 1787382810247,
+      "endTime": 1787384310247,
+      "durationSeconds": 1500,
+      "notes": "Cleared unread requests",
+      "productivityScore": 3,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_4_0_n2msn",
+      "title": "React State Refactor",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787451510247,
+      "endTime": 1787457210247,
+      "durationSeconds": 5700,
+      "notes": "Completed modular reducer extraction",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_4_1_q6jzr",
+      "title": "Sprint Backlog Review",
+      "categoryId": "cat_meetings",
+      "startTime": 1787458410247,
+      "endTime": 1787461110247,
+      "durationSeconds": 2700,
+      "notes": "Aligned on Q3 milestone priorities",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_4_2_nce0d",
+      "title": "Design System Tokens",
+      "categoryId": "cat_design",
+      "startTime": 1787462310247,
+      "endTime": 1787466510247,
+      "durationSeconds": 4200,
+      "notes": "Standardized spacing and semantic colors",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_4_3_4axhv",
+      "title": "Performance Profiling",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787467710247,
+      "endTime": 1787471010247,
+      "durationSeconds": 3300,
+      "notes": "Identified rendering bottlenecks",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_3_0_09zec",
+      "title": "Email & Task Sorting",
+      "categoryId": "cat_admin",
+      "startTime": 1787537910247,
+      "endTime": 1787539410247,
+      "durationSeconds": 1500,
+      "notes": "Cleared unread requests",
+      "productivityScore": 3,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_3_1_j60tc",
+      "title": "Mindfulness & Tea Break",
+      "categoryId": "cat_health",
+      "startTime": 1787540610247,
+      "endTime": 1787541810247,
+      "durationSeconds": 1200,
+      "notes": "Stretching and rest",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_3_2_f93de",
+      "title": "React State Refactor",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787543010247,
+      "endTime": 1787548710247,
+      "durationSeconds": 5700,
+      "notes": "Completed modular reducer extraction",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_2_0_knp2r",
+      "title": "Customer Demo Call",
+      "categoryId": "cat_meetings",
+      "startTime": 1787624310247,
+      "endTime": 1787626110247,
+      "durationSeconds": 1800,
+      "notes": "Walked through prototype v2",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_2_1_wmvzs",
+      "title": "Technical Whitepaper",
+      "categoryId": "cat_research",
+      "startTime": 1787627310247,
+      "endTime": 1787630910247,
+      "durationSeconds": 3600,
+      "notes": "Analyzed distributed caching strategies",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_2_2_299en",
+      "title": "Email & Task Sorting",
+      "categoryId": "cat_admin",
+      "startTime": 1787632110247,
+      "endTime": 1787633610247,
+      "durationSeconds": 1500,
+      "notes": "Cleared unread requests",
+      "productivityScore": 3,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_2_3_0pgt8",
+      "title": "Mindfulness & Tea Break",
+      "categoryId": "cat_health",
+      "startTime": 1787634810247,
+      "endTime": 1787636010247,
+      "durationSeconds": 1200,
+      "notes": "Stretching and rest",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_2_4_fhnzg",
+      "title": "React State Refactor",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787637210247,
+      "endTime": 1787642910247,
+      "durationSeconds": 5700,
+      "notes": "Completed modular reducer extraction",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_1_0_6j4hq",
+      "title": "Design System Tokens",
+      "categoryId": "cat_design",
+      "startTime": 1787710710247,
+      "endTime": 1787714910247,
+      "durationSeconds": 4200,
+      "notes": "Standardized spacing and semantic colors",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_1_1_zho2j",
+      "title": "Performance Profiling",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787716110247,
+      "endTime": 1787719410247,
+      "durationSeconds": 3300,
+      "notes": "Identified rendering bottlenecks",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_1_2_rj6b1",
+      "title": "Customer Demo Call",
+      "categoryId": "cat_meetings",
+      "startTime": 1787720610247,
+      "endTime": 1787722410247,
+      "durationSeconds": 1800,
+      "notes": "Walked through prototype v2",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_1_3_1utxx",
+      "title": "Technical Whitepaper",
+      "categoryId": "cat_research",
+      "startTime": 1787723610247,
+      "endTime": 1787727210247,
+      "durationSeconds": 3600,
+      "notes": "Analyzed distributed caching strategies",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_0_0_yrxct",
+      "title": "React State Refactor",
+      "categoryId": "cat_deep_work",
+      "startTime": 1787797110247,
+      "endTime": 1787802810247,
+      "durationSeconds": 5700,
+      "notes": "Completed modular reducer extraction",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_0_1_iq8tg",
+      "title": "Sprint Backlog Review",
+      "categoryId": "cat_meetings",
+      "startTime": 1787804010247,
+      "endTime": 1787806710247,
+      "durationSeconds": 2700,
+      "notes": "Aligned on Q3 milestone priorities",
+      "productivityScore": 4,
+      "tags": [
+        "SprintTrack"
+      ]
+    },
+    {
+      "id": "log_0_2_c4p1r",
+      "title": "Design System Tokens",
+      "categoryId": "cat_design",
+      "startTime": 1787807910247,
+      "endTime": 1787812110247,
+      "durationSeconds": 4200,
+      "notes": "Standardized spacing and semantic colors",
+      "productivityScore": 5,
+      "tags": [
+        "SprintTrack"
+      ]
+    }
+  ],
+  "activeSession": null,
+  "settings": {
+    "dailyGoalHours": 6.5,
+    "autoLockMinutes": 15,
+    "soundEnabled": true,
+    "timeFormat": "24h"
+  }
+}

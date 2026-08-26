@@ -1,0 +1,6 @@
+{
+  "name": "Chronos Time Tracker",
+  "description": "Modern lightweight time tracker with one-tap session logging, visual category analytics, and 4-digit PIN security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
